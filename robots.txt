@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manuelpenalvar.github.io/amazon-fba-postmortem/sitemap.xml
